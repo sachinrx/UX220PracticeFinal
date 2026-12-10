@@ -1,1 +1,46 @@
-<!-- rewrite this document with the required content -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tim Berners-Lee</title>
+    <style>
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <h1>Tim Berners-Lee</h1>
+        <a href="https://en.wikipedia.org/wiki/Tim_Berners-Lee">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Tim_Berners-Lee_2016.jpg" alt="Tim Berners-Lee speaking in 2016" width="360">
+        </a>
+        <h2>The inventor of the World Wide Web invented</h2>
+        <dl>
+            <dt>HTML (HyperText Markup Language)</dt>
+            <dd>The language used to structure the content of web pages.</dd>
+            <dt>HTTP (HyperText Transfer Protocol)</dt>
+            <dd>The rules browsers and web servers use to request and send web pages.</dd>
+            <dt>URL (Uniform Resource Locator)</dt>
+            <dd>The address used to locate a page or another resource on the web.</dd>
+        </dl>
+    </main>
+    <footer>
+        <p>Copyright &copy; <x-year></x-year> Sachin Ramroop</p>
+    </footer>
+    <script>
+        class Year extends HTMLElement {
+            connectedCallback() {
+                this.innerHTML = new Date().getFullYear();
+            }
+        }
+
+        customElements.define("x-year", Year);
+    </script>
+</body>
+
+</html>
